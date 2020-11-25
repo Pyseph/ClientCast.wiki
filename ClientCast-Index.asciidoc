@@ -1,0 +1,17 @@
+This page describes the functions of ClientCast.
+
+# Constructors
+
+ClientCaster:Initialize
+
+# Functions
+
+ClientCaster:Destroy
+ClientCaster:GetHitbox
+ClientCaster:GetRaycastParams
+ClientCaster:Debug
+
+# Events
+
+ClientCaster.Collided
+ClientCaster.HumanoidCollided
