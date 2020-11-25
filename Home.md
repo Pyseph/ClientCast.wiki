@@ -1,0 +1,52 @@
+## Table of Contents
+- [Introduction](https://github.com/flareo/ClientCast/wiki#introduction)
+- [Example Usage](https://github.com/flareo/ClientCast/wiki#example-usage)
+
+## Introduction
+ClientCast is a simple and elegant solution to handling weapon hitboxes.
+
+This module is written with efficiency, simplicity and customizability in mind.
+
+ClientCast is a module allowing for easy customization, integration and modification. This module is meant to be bareboned and as such is only ~140 lines, excluding the custom-made Connection and Maid sub-modules used by this module. ClientCast relies solely on raycasts to provide with hitbox data, and as such is not only extremely efficient, but also provides detailed information on where and when it hit an object.
+
+This module is meant to be used on client, then have the information be sent to server, but this will be implemented at a later date as this module was originally created due to a competition between a friend and I.
+## Example Usage
+### Making a part kill players
+
+```lua
+local ClientCast = require(game.ReplicatedStorage.ClientCast)
+
+local KillPart = Instance.new('Part')
+KillPart.Anchored = true
+KillPart.CanCollide = false
+KillPart.CFrame *= CFrame.new(0, 1, 0)
+KillPart.Parent = workspace
+
+function GenerateAttachment(Position)
+	local Attachment = Instance.new('Attachment')
+	Attachment.Name = 'DmgPoint'
+	Attachment.Position = Position
+	Attachment.Parent = KillPart
+end
+
+for X = -2, 2 do
+	GenerateAttachment(Vector3.new(X, Y, Z))
+end
+
+local ClientCaster = ClientCast.new(KillPart, RaycastParams.new())
+local Debounce = {}
+ClientCaster.HumanoidCollided:Connect(function(RaycastResult, HitHumanoid)
+	if Debounce[HitHumanoid] then
+		return
+	end
+	Debounce[HitHumanoid] = true
+	print('Ow!')
+	HitHumanoid:TakeDamage(10)
+	
+	wait(0.5)
+	Debounce[HitHumanoid] = false
+end)
+ClientCaster:Initialize()
+```
+### Note: This will not work until the part starts moving around.
+[![asciicast](https://cdn.discordapp.com/attachments/623866531138371612/781248496979804220/unknown.png)](https://cdn.discordapp.com/attachments/623866531138371612/781247798589915166/bqa6Y6hmbN.mp4)
