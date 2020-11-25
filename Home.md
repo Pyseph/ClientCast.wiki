@@ -19,7 +19,7 @@ local ClientCast = require(game.ReplicatedStorage.ClientCast)
 local KillPart = Instance.new('Part')
 KillPart.Anchored = true
 KillPart.CanCollide = false
-KillPart.CFrame *= CFrame.new(0, 1, 0)
+KillPart.CFrame = CFrame.new(0, 1, 0)
 KillPart.Parent = workspace
 
 function GenerateAttachment(Position)
