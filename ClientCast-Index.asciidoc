@@ -7,11 +7,15 @@ ClientCaster:Initialize
 # Functions
 
 ClientCaster:Destroy
+
 ClientCaster:GetHitbox
+
 ClientCaster:GetRaycastParams
+
 ClientCaster:Debug
 
 # Events
 
 ClientCaster.Collided
+
 ClientCaster.HumanoidCollided
