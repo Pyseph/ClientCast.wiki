@@ -1,0 +1,1 @@
+A [**_Signal_**](https://github.com/flareo/ClientCast/signal) is ClientCast's custom implementation of Roblox's [RBXScriptSignals](https://developer.roblox.com/en-us/api-reference/datatype/RBXScriptSignal).
