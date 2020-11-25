@@ -1,1 +1,32 @@
-TBD
+# Properties
+
+###  _[RaycastParams](https://developer.roblox.com/en-us/api-reference/datatype/RaycastParams)_ RaycastParams
+Returns the ClientCaster's set RaycastParams. This property can be edited.
+
+###  _[Boolean](https://developer.roblox.com/en-us/articles/Boolean)_ Debug
+Returns whether the ClientCaster object has debug mode enabled, visualizing the ClientCaster's rays.
+
+### _[BasePart](https://developer.roblox.com/en-us/api-reference/class/BasePart)_ Object
+Returns the object that the ClientCaster is raycasting from.
+
+# Functions
+
+### _[Void](https://developer.roblox.com/en-us/articles/Nil)_ Debug(_[Boolean](https://developer.roblox.com/en-us/articles/Boolean)_ Bool)
+Toggles debug mode of a specific ClientCaster. This feature is light-weight but is not nonetheless not recommended for in-game use.
+
+### _[Void](https://developer.roblox.com/en-us/articles/Nil)_ Destroy()
+Destroys the ClientCaster object, efficiently cleaning up what's left using a [Maid](https://github.com/Quenty/NevermoreEngine/blob/version2/Modules/Shared/Events/Maid.lua).
+
+### _[Void](https://developer.roblox.com/en-us/articles/Nil)_ Initialize()
+Initializes the ClientCaster object, starting to raycast for the hit detection.
+
+### _[Void](https://developer.roblox.com/en-us/articles/Nil)_ Stop()
+Stops the ClientCaster object, making it no longer raycast for hit detection.
+
+# Events
+
+### _[Signal](https://developer.roblox.com/en-us/articles/Nil)_ Collided(_[RaycastResult](https://developer.roblox.com/en-us/api-reference/datatype/RaycastResult)_)
+Fires whenever *any* object intersects any one of the ClientCaster's rays.
+
+### _[Signal](https://developer.roblox.com/en-us/articles/Nil)_ HumanoidCollided(_[RaycastResult](https://developer.roblox.com/en-us/api-reference/datatype/RaycastResult)_, _[Humanoid](https://developer.roblox.com/en-us/api-reference/class/Humanoid)_)
+Fires whenever any of the ClientCaster's rays intersect with an object, whose parent has a _[Humanoid](https://developer.roblox.com/en-us/api-reference/class/Humanoid)_ object.
