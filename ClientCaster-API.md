@@ -1,7 +1,7 @@
 # Properties
 
 ###  _[RaycastParams](https://developer.roblox.com/en-us/api-reference/datatype/RaycastParams)_ RaycastParams
-Returns the ClientCaster's set RaycastParams. This property can be edited.
+Returns the ClientCaster's set [RaycastParams](https://developer.roblox.com/en-us/api-reference/datatype/RaycastParams). This property can be edited.
 
 ###  _[Boolean](https://developer.roblox.com/en-us/articles/Boolean)_ Debug
 Returns whether the ClientCaster object has debug mode enabled, visualizing the ClientCaster's rays.
@@ -10,7 +10,7 @@ Returns whether the ClientCaster object has debug mode enabled, visualizing the 
 Returns the object that the ClientCaster is raycasting from.
 
 ### _[Player](https://developer.roblox.com/en-us/api-reference/class/Player)_ Owner
-Returns the current player who is the owner of the caster, or nil in case of the server. The owner calculates intersections, and as such it's recommended to have the client calculate it to have less of a burden on the server.
+Returns the current [Player](https://developer.roblox.com/en-us/api-reference/class/Player) who is the owner of the caster, or [nil](https://developer.roblox.com/en-us/articles/Nil) in case of the server. The owner calculates intersections, and as such it's recommended to have the client calculate it to have less of a burden on the server.
 
 # Functions
 
@@ -27,13 +27,13 @@ Initializes the ClientCaster object, starting to raycast for the hit detection.
 Stops the ClientCaster object, making it no longer raycast for hit detection.
 
 ### _[Void](https://developer.roblox.com/en-us/articles/Nil)_ SetOwner(_[Player](https://developer.roblox.com/en-us/api-reference/class/Player)_ NewOwner)
-Sets the given player as owner for this caster object.
-When ``NewOwner`` is nil, the server will be the owner instead of a player.
+Sets the given [Player](https://developer.roblox.com/en-us/api-reference/class/Player) as owner for this caster object.
+When ``NewOwner`` is [nil](https://developer.roblox.com/en-us/articles/Nil), the server will be the owner instead of a [Player](https://developer.roblox.com/en-us/api-reference/class/Player).
 
 # Events
 
 ### _[Signal](https://developer.roblox.com/en-us/articles/Nil)_ Collided(_[RaycastResult](https://developer.roblox.com/en-us/api-reference/datatype/RaycastResult)_)
-Fires whenever *any* object intersects any one of the ClientCaster's rays.
+Fires whenever any object intersects any one of the ClientCaster's rays.
 
 ### _[Signal](https://developer.roblox.com/en-us/articles/Nil)_ HumanoidCollided(_[RaycastResult](https://developer.roblox.com/en-us/api-reference/datatype/RaycastResult)_, _[Humanoid](https://developer.roblox.com/en-us/api-reference/class/Humanoid)_)
 Fires whenever any of the ClientCaster's rays intersect with an object, whose parent has a _[Humanoid](https://developer.roblox.com/en-us/api-reference/class/Humanoid)_ object.
