@@ -1,15 +1,15 @@
 # Properties
 
-### [Editable] _[RaycastParams](https://developer.roblox.com/en-us/api-reference/datatype/RaycastParams)_ RaycastParams
+### [[Editable]]() _[RaycastParams](https://developer.roblox.com/en-us/api-reference/datatype/RaycastParams)_ RaycastParams
 Returns the ClientCaster's set [RaycastParams](https://developer.roblox.com/en-us/api-reference/datatype/RaycastParams). This property can be edited.
 
-### [Editable] _[Boolean](https://developer.roblox.com/en-us/articles/Boolean)_ Debug
+### [[Editable]]() _[Boolean](https://developer.roblox.com/en-us/articles/Boolean)_ Debug
 Returns whether the ClientCaster object has debug mode enabled, visualizing the ClientCaster's rays.
 
-### [Editable] _[BasePart](https://developer.roblox.com/en-us/api-reference/class/BasePart)_ Object
+### [[Editable]]() _[BasePart](https://developer.roblox.com/en-us/api-reference/class/BasePart)_ Object
 Returns the object that the ClientCaster is raycasting from.
 
-### [Editable] _[Player](https://developer.roblox.com/en-us/api-reference/class/Player)_ Owner
+### [[Editable]]() _[Player](https://developer.roblox.com/en-us/api-reference/class/Player)_ Owner
 Returns the current [Player](https://developer.roblox.com/en-us/api-reference/class/Player) who is the owner of the caster, or [nil](https://developer.roblox.com/en-us/articles/Nil) in case of the server. The owner calculates intersections, and as such it's recommended to have the client calculate it to have less of a burden on the server.
 
 # Functions
