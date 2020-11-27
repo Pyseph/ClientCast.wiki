@@ -9,6 +9,9 @@ Returns whether the ClientCaster object has debug mode enabled, visualizing the 
 ### _[BasePart](https://developer.roblox.com/en-us/api-reference/class/BasePart)_ Object
 Returns the object that the ClientCaster is raycasting from.
 
+### _[Player](https://developer.roblox.com/en-us/api-reference/class/Player)_ Owner
+Returns the current player who is the owner of the caster, or nil in case of the server. The owner calculates intersections, and as such it's recommended to have the client calculate it to have less of a burden on the server.
+
 # Functions
 
 ### _[Void](https://developer.roblox.com/en-us/articles/Nil)_ Debug(_[Boolean](https://developer.roblox.com/en-us/articles/Boolean)_ Bool)
@@ -22,6 +25,10 @@ Initializes the ClientCaster object, starting to raycast for the hit detection.
 
 ### _[Void](https://developer.roblox.com/en-us/articles/Nil)_ Stop()
 Stops the ClientCaster object, making it no longer raycast for hit detection.
+
+### _[Void](https://developer.roblox.com/en-us/articles/Nil)_ SetOwner(_[Player](https://developer.roblox.com/en-us/api-reference/class/Player)_ NewOwner)
+Sets the given player as owner for this caster object.
+When ``NewOwner`` is nil, the server will be the owner instead of a player.
 
 # Events
 
