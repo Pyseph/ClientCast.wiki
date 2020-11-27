@@ -7,9 +7,8 @@ ClientCast is a simple and elegant solution to handling weapon hitboxes.
 
 This module is written with efficiency, simplicity and customizability in mind.
 
-ClientCast is a module allowing for easy customization, integration and modification. This module is meant to be bareboned and as such is only ~140 lines, excluding the custom-made Connection and Maid sub-modules used by this module. ClientCast relies solely on raycasts to provide with hitbox data, and as such is not only extremely efficient, but also provides detailed information on where and when it hit an object.
+ClientCast is a module allowing for easy customization, integration and modification. This module is meant to be bareboned. ClientCast relies solely on raycasts to provide with hitbox data, and as such is not only extremely efficient, but also provides detailed information on where and when it hit an object. If you would like to get extra data or add your own functions, the best solution would be to simply wrap the object and add your own methods onto it.
 
-This module is meant to be used on client, then have the information be sent to server, but this will be implemented at a later date as this module was originally created due to a competition between a friend and I.
 ## Example Usage
 ### Making a part kill players
 
