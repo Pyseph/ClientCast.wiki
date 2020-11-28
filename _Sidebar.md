@@ -4,6 +4,7 @@
 ## Examples
 
 - [Example Usage](https://github.com/flareo/ClientCast/wiki#example-usage)
+- [Setup](https://github.com/flareo/ClientCast/wiki#setup)
 ## Docs
 
 - [API](https://github.com/flareo/ClientCast/wiki/ClientCast-API)
