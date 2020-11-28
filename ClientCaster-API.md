@@ -18,13 +18,13 @@ Returns the current [Player](https://developer.roblox.com/en-us/api-reference/cl
 Toggles debug mode of this ClientCaster. This feature is light-weight but is not nonetheless not recommended for in-game use.
 
 ### _[Void](https://developer.roblox.com/en-us/articles/Nil)_ Destroy()
-Destroys the ClientCaster object, efficiently cleaning up what's left using a [Maid](https://github.com/Quenty/NevermoreEngine/blob/version2/Modules/Shared/Events/Maid.lua).
+Destroys this ClientCaster object, efficiently cleaning up what's left using a [Maid](https://github.com/Quenty/NevermoreEngine/blob/version2/Modules/Shared/Events/Maid.lua).
 
-### _[Void](https://developer.roblox.com/en-us/articles/Nil)_ Initialize()
-Initializes the ClientCaster object, starting to raycast for the hit detection.
+### _[Void](https://developer.roblox.com/en-us/articles/Nil)_ Start()
+Starts this ClientCaster object, starting to raycast for the hit detection.
 
 ### _[Void](https://developer.roblox.com/en-us/articles/Nil)_ Stop()
-Stops the ClientCaster object, making it no longer raycast for hit detection.
+Stops this ClientCaster object, stopping raycasts for hit detection.
 
 ### _[Void](https://developer.roblox.com/en-us/articles/Nil)_ SetOwner(_[Player](https://developer.roblox.com/en-us/api-reference/class/Player)_ NewOwner)
 Sets the given [Player](https://developer.roblox.com/en-us/api-reference/class/Player) as owner for this caster object.
