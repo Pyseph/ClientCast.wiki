@@ -66,3 +66,10 @@ Caster:SetOwner(Player)
 -- Start detecting collisions
 Caster:Start()
 ```
+
+## Links
+
+- [Home](https://github.com/flareo/ClientCast/wiki)
+- [Example Usage](https://github.com/flareo/ClientCast/wiki#example-usage)
+- [Setup](https://github.com/flareo/ClientCast/wiki#setup)
+- [API](https://github.com/flareo/ClientCast/wiki/ClientCast-API)
