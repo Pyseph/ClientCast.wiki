@@ -43,7 +43,7 @@ ClientCaster.HumanoidCollided:Connect(function(RaycastResult, HitHumanoid)
 	wait(0.5)
 	Debounce[HitHumanoid] = false
 end)
-ClientCaster:Initialize()
+ClientCaster:Start()
 ```
 ### Note: This will not work until the part starts moving around.
 [![asciicast](https://cdn.discordapp.com/attachments/623866531138371612/781248496979804220/unknown.png)](https://cdn.discordapp.com/attachments/623866531138371612/781247798589915166/bqa6Y6hmbN.mp4)
