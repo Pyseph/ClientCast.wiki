@@ -47,3 +47,22 @@ ClientCaster:Start()
 ```
 ### Note: This will not work until the part starts moving around.
 [![asciicast](https://cdn.discordapp.com/attachments/623866531138371612/781248496979804220/unknown.png)](https://cdn.discordapp.com/attachments/623866531138371612/781247798589915166/bqa6Y6hmbN.mp4)
+
+## Setup
+
+To start using this module, simply put attachments called ``DmgPoint`` (name is customizable in the ``Settings`` table at the top of the ``ClientCast`` ModuleScript) inside the object, and then create a ClientCaster object, with it's ``Object`` set to your hitbox.
+Example:
+```lua
+-- Call module
+local ClientCast = require(PATH.ClientCast)
+-- Create ClientCaster object
+local Caster = ClientCast.new(workspace.Part, RaycastParams.new())
+
+-- Connect callback to 'Collided' event
+Caster.Collided:Connect(print)
+-- Set owner of ClientCaster, who will be the one to calculate collisions.
+-- You can skip this if you want the server to be the owner.
+Caster:SetOwner(Player)
+-- Start detecting collisions
+Caster:Start()
+```
