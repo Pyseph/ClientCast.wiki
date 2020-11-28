@@ -1,7 +1,7 @@
 # Properties
 
-### [[Editable]]() _[RaycastParams](https://developer.roblox.com/en-us/api-reference/datatype/RaycastParams)_ RaycastParams
-Returns the ClientCaster's set [RaycastParams](https://developer.roblox.com/en-us/api-reference/datatype/RaycastParams). This property can be edited.
+### [[Read-Only]]() _[RaycastParams](https://developer.roblox.com/en-us/api-reference/datatype/RaycastParams)_ RaycastParams
+Returns the ClientCaster's set [RaycastParams](https://developer.roblox.com/en-us/api-reference/datatype/RaycastParams).
 
 ### [[Editable]]() _[Boolean](https://developer.roblox.com/en-us/articles/Boolean)_ Debug
 Returns whether the ClientCaster object has debug mode enabled, visualizing the ClientCaster's rays.
@@ -9,7 +9,7 @@ Returns whether the ClientCaster object has debug mode enabled, visualizing the 
 ### [[Editable]]() _[BasePart](https://developer.roblox.com/en-us/api-reference/class/BasePart)_ Object
 Returns the object that the ClientCaster is raycasting from.
 
-### [[Editable]]() _[Player](https://developer.roblox.com/en-us/api-reference/class/Player)_ Owner
+### [[Read-Only]]() _[Player](https://developer.roblox.com/en-us/api-reference/class/Player)_ Owner
 Returns the current [Player](https://developer.roblox.com/en-us/api-reference/class/Player) who is the owner of the caster, or [nil](https://developer.roblox.com/en-us/articles/Nil) in case of the server. The owner calculates intersections, and as such it's recommended to have the client calculate it to have less of a burden on the server.
 
 # Functions
@@ -29,6 +29,12 @@ Stops the ClientCaster object, making it no longer raycast for hit detection.
 ### _[Void](https://developer.roblox.com/en-us/articles/Nil)_ SetOwner(_[Player](https://developer.roblox.com/en-us/api-reference/class/Player)_ NewOwner)
 Sets the given [Player](https://developer.roblox.com/en-us/api-reference/class/Player) as owner for this caster object.
 When ``NewOwner`` is [nil](https://developer.roblox.com/en-us/articles/Nil), the server will be the owner instead of a [Player](https://developer.roblox.com/en-us/api-reference/class/Player).
+
+### _[Void](https://developer.roblox.com/en-us/articles/Nil)_ GetOwner()
+Returns the current [Player](https://developer.roblox.com/en-us/api-reference/class/Player) who is the owner of this ClientCaster, or [nil](https://developer.roblox.com/en-us/articles/Nil) in case of the server.
+
+### _[Void](https://developer.roblox.com/en-us/articles/Nil)_ EditRaycastParams(_[RaycastParams](https://developer.roblox.com/en-us/api-reference/datatype/RaycastParams)_ RaycastParameters)
+Updates the ClientCaster's [RaycastParams](https://developer.roblox.com/en-us/api-reference/datatype/RaycastParams) property.
 
 # Events
 
