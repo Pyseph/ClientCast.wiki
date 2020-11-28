@@ -48,4 +48,4 @@ Sets this ClientCaster's object which it will raycast from to ``Object``.
 Fires whenever any object intersects any one of the ClientCaster's rays.
 
 ### _[Signal](https://developer.roblox.com/en-us/articles/Nil)_ HumanoidCollided(_[RaycastResult](https://developer.roblox.com/en-us/api-reference/datatype/RaycastResult)_, _[Humanoid](https://developer.roblox.com/en-us/api-reference/class/Humanoid)_)
-Fires whenever any of the ClientCaster's rays intersect with an object, whose parent has a _[Humanoid](https://developer.roblox.com/en-us/api-reference/class/Humanoid)_ object.
+Fires whenever any of the ClientCaster's rays intersect with an object, whose parent has a [Humanoid](https://developer.roblox.com/en-us/api-reference/class/Humanoid) object.
