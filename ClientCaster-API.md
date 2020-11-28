@@ -31,7 +31,7 @@ Sets the given [Player](https://developer.roblox.com/en-us/api-reference/class/P
 When ``NewOwner`` is [nil](https://developer.roblox.com/en-us/articles/Nil), the server will be the owner instead of a [Player](https://developer.roblox.com/en-us/api-reference/class/Player).
 
 ### _[Void](https://developer.roblox.com/en-us/articles/Nil)_ GetOwner()
-Returns the current [Player](https://developer.roblox.com/en-us/api-reference/class/Player) who is the owner of this ClientCaster, or [nil](https://developer.roblox.com/en-us/articles/Nil) in case of the server.
+Returns the current [Player](https://developer.roblox.com/en-us/api-reference/class/Player) who is the owner of the caster, or [nil](https://developer.roblox.com/en-us/articles/Nil) in case of the server. The owner calculates intersections, and as such it's recommended to have the client calculate it to have less of a burden on the server.
 
 ### _[Void](https://developer.roblox.com/en-us/articles/Nil)_ EditRaycastParams(_[RaycastParams](https://developer.roblox.com/en-us/api-reference/datatype/RaycastParams)_ RaycastParameters)
 Updates the ClientCaster's [RaycastParams](https://developer.roblox.com/en-us/api-reference/datatype/RaycastParams) property.
