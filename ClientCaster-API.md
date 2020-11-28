@@ -3,10 +3,10 @@
 ### [[Read-Only]]() _[RaycastParams](https://developer.roblox.com/en-us/api-reference/datatype/RaycastParams)_ RaycastParams
 Returns the ClientCaster's set [RaycastParams](https://developer.roblox.com/en-us/api-reference/datatype/RaycastParams).
 
-### [[Editable]]() _[Boolean](https://developer.roblox.com/en-us/articles/Boolean)_ Debug
+### [[Read-Only]]() _[Boolean](https://developer.roblox.com/en-us/articles/Boolean)_ Debug
 Returns whether the ClientCaster object has debug mode enabled, visualizing the ClientCaster's rays.
 
-### [[Editable]]() _[BasePart](https://developer.roblox.com/en-us/api-reference/class/BasePart)_ Object
+### [[Read-Only]]() _[BasePart](https://developer.roblox.com/en-us/api-reference/class/BasePart)_ Object
 Returns the object that the ClientCaster is raycasting from.
 
 ### [[Read-Only]]() _[Player](https://developer.roblox.com/en-us/api-reference/class/Player)_ Owner
@@ -15,7 +15,7 @@ Returns the current [Player](https://developer.roblox.com/en-us/api-reference/cl
 # Functions
 
 ### _[Void](https://developer.roblox.com/en-us/articles/Nil)_ Debug(_[Boolean](https://developer.roblox.com/en-us/articles/Boolean)_ Bool)
-Toggles debug mode of a specific ClientCaster. This feature is light-weight but is not nonetheless not recommended for in-game use.
+Toggles debug mode of this ClientCaster. This feature is light-weight but is not nonetheless not recommended for in-game use.
 
 ### _[Void](https://developer.roblox.com/en-us/articles/Nil)_ Destroy()
 Destroys the ClientCaster object, efficiently cleaning up what's left using a [Maid](https://github.com/Quenty/NevermoreEngine/blob/version2/Modules/Shared/Events/Maid.lua).
@@ -35,6 +35,12 @@ Returns the current [Player](https://developer.roblox.com/en-us/api-reference/cl
 
 ### _[Void](https://developer.roblox.com/en-us/articles/Nil)_ EditRaycastParams(_[RaycastParams](https://developer.roblox.com/en-us/api-reference/datatype/RaycastParams)_ RaycastParameters)
 Updates the ClientCaster's [RaycastParams](https://developer.roblox.com/en-us/api-reference/datatype/RaycastParams) property.
+
+### _[BasePart](https://developer.roblox.com/en-us/api-reference/class/BasePart)_ GetObject()
+Returns the object this ClientCaster is raycasting from.
+
+### _[Void](https://developer.roblox.com/en-us/articles/Nil)_ SetObject(_[BasePart](https://developer.roblox.com/en-us/api-reference/class/BasePart)_ Object)
+Sets this ClientCaster's object which it will raycast from to ``Object``.
 
 # Events
 
