@@ -1,6 +1,8 @@
 ## Table of Contents
 - [Introduction](https://github.com/flareo/ClientCast/wiki#introduction)
 - [Example Usage](https://github.com/flareo/ClientCast/wiki#example-usage)
+- [Setup](https://github.com/flareo/ClientCast/wiki#setup)
+- [Links](https://github.com/flareo/ClientCast/wiki#links)
 
 ## Introduction
 ClientCast is a simple and elegant solution to handling weapon hitboxes. This module is written with efficiency, simplicity and customizability in mind. This module is meant to be bareboned. ClientCast relies solely on raycasts to provide with hitbox data, and as such is not only extremely efficient, but also provides detailed information on where and when it hit an object. If you would like to get extra data or add your own functions, the best solution would be to simply wrap the object and add your own methods onto it.
