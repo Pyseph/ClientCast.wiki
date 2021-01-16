@@ -1,4 +1,4 @@
-A Signal is a special object returned by the Connect method of an Event (Signal). This is used primarily to disconnect a listener from an Event.
+A Signal is a special object returned by the Connect method of an [Event](https://github.com/PysephRBX/RBXConnection/wiki/Signal-API) ([Signal](https://github.com/PysephRBX/RBXConnection/wiki/Signal-API)). This is used primarily to disconnect a listener from an [Event](https://github.com/PysephRBX/RBXConnection/wiki/Signal-API).
 
 # Properties
 ### _[bool]()_ **Connection.Connected**
