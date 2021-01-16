@@ -4,7 +4,7 @@ A [Signal](https://github.com/flareo/ClientCast/signal) is [ClientCast](https://
 # Functions
 
 ### _[Variant]()_ Invoked:Connect(_[Function](https://developer.roblox.com/en-us/articles/Function)_ Callback)
-Establishes a callback function to be called whenever the event is invoked. The Callback's parameters is whatever was invoked to the connection.
+Establishes a callback function to be called whenever the event is invoked. The Callback's parameters is whatever was invoked to the connection. Returns a [Connection](https://github.com/PysephRBX/ClientCast/wiki/Connection).
 
 ### _[Variant]()_ Invoked:Wait()
 Yields the current thread until this connection is invoked. Returns what was invoked to the connection.
