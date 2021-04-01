@@ -12,10 +12,20 @@ Returns the object that the ``ClientCaster`` is raycasting from.
 ### [[Read-Only]]() _[Player](https://developer.roblox.com/en-us/api-reference/class/Player)_ Owner
 Returns the current [Player](https://developer.roblox.com/en-us/api-reference/class/Player) who is the owner of the caster, or [nil](https://developer.roblox.com/en-us/articles/Nil) in case of the server. The owner calculates intersections, and as such it's recommended to have the client calculate it to have less of a burden on the server.
 
+### [[Read-Only]]() _[Boolean](https://developer.roblox.com/en-us/articles/Boolean)_ Disabled
+Returns whether the ``ClientCaster`` is disabled (not raycasting).
+
 # Functions
 
 ### ``[Yielding]`` _[Number](https://github.com/PysephRBX/ClientCast/wiki/ClientCaster-API/#)_ GetPing()
 If the ``ClientCaster`` object has a set ``Owner``, it will return the ping of that player by calculating delay between client-server. **NOTE** This is a yielding function, and it will yield until it get's the players ping.
+
+### _[Void](https://developer.roblox.com/en-us/articles/Nil)_ StartDebug()
+Starts the debug trails of the ``ClientCaster``.
+
+### _[Void](https://developer.roblox.com/en-us/articles/Nil)_ DisableDebug()
+Disables the debug trails of the ``ClientCaster``.
+
 
 ### _[Void](https://developer.roblox.com/en-us/articles/Nil)_ SetMaxPingExhaustion(_[Number](https://github.com/PysephRBX/ClientCast/wiki/ClientCaster-API/#)_ Time)
 Determines how long the ``ClientCaster:GetPing()`` method can yield for before resuming, to protect against potential exploiting. Default exhaustion time is ``1``.
