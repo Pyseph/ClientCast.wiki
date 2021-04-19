@@ -6,6 +6,9 @@ Returns the ``ClientCaster``'s set [RaycastParams](https://developer.roblox.com/
 ### [[Read-Only]]() _[Boolean](https://developer.roblox.com/en-us/articles/Boolean)_ Debug
 Returns whether the ``ClientCaster`` object has debug mode enabled, visualizing the ``ClientCaster``'s rays.
 
+### [[Read-Only]]() _[Boolean](https://developer.roblox.com/en-us/articles/Boolean)_ Recursive
+Determines whether the Caster object will search for Raycast points (``DmgPoint``s) from the whole object's descendants, rather then the object's direct children.
+
 ### [[Read-Only]]() _[BasePart](https://developer.roblox.com/en-us/api-reference/class/BasePart)_ Object
 Returns the object that the ``ClientCaster`` is raycasting from.
 
@@ -26,6 +29,8 @@ Starts the debug trails of the ``ClientCaster``.
 ### _[Void](https://developer.roblox.com/en-us/articles/Nil)_ DisableDebug()
 Disables the debug trails of the ``ClientCaster``.
 
+### _[Void](https://developer.roblox.com/en-us/articles/Nil)_ SetRecursive(_[Boolean](https://developer.roblox.com/en-us/articles/Boolean)_ Bool)
+when set to ``true``, the ``ClientCaster``object will search for Raycast points (``DmgPoint``s) from the whole ``Object``'s descendants, rather then the ``Object``'s direct children. Useful for models and characters.
 
 ### _[Void](https://developer.roblox.com/en-us/articles/Nil)_ SetMaxPingExhaustion(_[Number](https://github.com/PysephRBX/ClientCast/wiki/ClientCaster-API/#)_ Time)
 Determines how long the ``ClientCaster:GetPing()`` method can yield for before resuming, to protect against potential exploiting. Default exhaustion time is ``1``.
