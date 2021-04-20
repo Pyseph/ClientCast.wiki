@@ -13,7 +13,7 @@ The main forte of ClientCast lies in the fact that you can easily communicate wi
 ### Making a part kill players
 Simply parent the ClientCast folder to ServerStorage and run this script on the server:
 ```lua
-local ClientCast = require(game.ServerStorage.ClientCast.ClientCast)
+local ClientCast = require(game.ServerStorage.ClientCast)
 
 local KillPart = Instance.new('Part')
 KillPart.Anchored = true
