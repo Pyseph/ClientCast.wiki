@@ -1,21 +1,21 @@
 # Properties
 
-### [[Read-Only]]() _[RaycastParams](https://developer.roblox.com/en-us/api-reference/datatype/RaycastParams)_ RaycastParams
+### ``[Read-Only]``() _[RaycastParams](https://developer.roblox.com/en-us/api-reference/datatype/RaycastParams)_ RaycastParams
 Returns the ``ClientCaster``'s set [RaycastParams](https://developer.roblox.com/en-us/api-reference/datatype/RaycastParams).
 
-### [[Read-Only]]() _[Boolean](https://developer.roblox.com/en-us/articles/Boolean)_ Debug
+### ``[Read-Only]``() _[Boolean](https://developer.roblox.com/en-us/articles/Boolean)_ Debug
 Returns whether the ``ClientCaster`` object has debug mode enabled, visualizing the ``ClientCaster``'s rays.
 
-### [[Read-Only]]() _[Boolean](https://developer.roblox.com/en-us/articles/Boolean)_ Recursive
+### ``[Read-Only]``() _[Boolean](https://developer.roblox.com/en-us/articles/Boolean)_ Recursive
 Determines whether the Caster object will search for Raycast points (``DmgPoint``s) from the whole object's descendants, rather then the object's direct children.
 
-### [[Read-Only]]() _[BasePart](https://developer.roblox.com/en-us/api-reference/class/BasePart)_ Object
+### ``[Read-Only]``() _[BasePart](https://developer.roblox.com/en-us/api-reference/class/BasePart)_ Object
 Returns the object that the ``ClientCaster`` is raycasting from.
 
-### [[Read-Only]]() _[Player](https://developer.roblox.com/en-us/api-reference/class/Player)_ Owner
+### ``[Read-Only]``() _[Player](https://developer.roblox.com/en-us/api-reference/class/Player)_ Owner
 Returns the current [Player](https://developer.roblox.com/en-us/api-reference/class/Player) who is the owner of the caster, or [nil](https://developer.roblox.com/en-us/articles/Nil) in case of the server. The owner calculates intersections, and as such it's recommended to have the client calculate it to have less of a burden on the server.
 
-### [[Read-Only]]() _[Boolean](https://developer.roblox.com/en-us/articles/Boolean)_ Disabled
+### ``[Read-Only]``() _[Boolean](https://developer.roblox.com/en-us/articles/Boolean)_ Disabled
 Returns whether the ``ClientCaster`` is disabled (not raycasting).
 
 # Functions
